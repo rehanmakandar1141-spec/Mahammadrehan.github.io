@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Personal portfolio website">
+<title>Rizwan Makandar | Personal Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#141c31;--text:#eef2ff;--muted:#aab4cc;--accent:#7c9cff;--line:#293451}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#1c2a50 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1050px,92%);margin:auto}header{position:sticky;top:0;background:#0b1020dd;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:2}
+nav{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:15px 0}.brand{font-weight:800;letter-spacing:.4px}.brand span{color:var(--accent)}.links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--muted)}.links a:hover{color:white}
+.hero{padding:92px 0 70px;display:grid;grid-template-columns:1.5fr .8fr;gap:35px;align-items:center}.tag{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(40px,7vw,70px);line-height:1.06;margin:14px 0}.hero p{color:var(--muted);max-width:620px}.btn{display:inline-block;background:var(--accent);color:#081027;padding:11px 18px;border-radius:9px;font-weight:800;margin-top:14px}.avatar{width:220px;height:220px;border-radius:35px;background:linear-gradient(145deg,#263d75,#17213b);display:grid;place-items:center;font-size:70px;font-weight:900;color:#cbd7ff;justify-self:center;border:1px solid #40578b;box-shadow:0 25px 70px #0006}
+section{padding:35px 0 48px;scroll-margin-top:75px}.section-title{font-size:27px;margin:0 0 20px}.section-title:after{content:"";display:block;width:48px;height:3px;background:var(--accent);margin-top:8px;border-radius:5px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:linear-gradient(145deg,#18223a,#11192b);border:1px solid var(--line);border-radius:15px;padding:21px}.card h3{margin:0 0 8px}.card p,.muted{color:var(--muted);margin:0}.bio-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.bio-item{padding:12px 14px;border-radius:10px;background:#ffffff08}.bio-item small{display:block;color:var(--muted)}ul.clean{margin:8px 0 0;padding-left:20px;color:var(--muted)}.pill{display:inline-block;border:1px solid #40517b;background:#202d4a;color:#dce5ff;padding:7px 12px;border-radius:30px;margin:5px 5px 0 0;font-size:14px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:14px}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:60px}.avatar{grid-row:1;width:150px;height:150px;font-size:50px}.grid,.bio-list{grid-template-columns:1fr}.links{gap:10px;font-size:12px}nav{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#">RIZWAN<span>.</span></a><div class="links"><a href="#about">About</a><a href="#social">Social Activities</a><a href="#interests">Interests</a><a href="#achievements">Achievements</a><a href="#hobbies">Hobbies</a></div></nav></div></header>
+<main class="wrap">
+<div class="hero"><div><div class="tag">Welcome to my personal website</div><h1>Hello, I'm<br>Rizwan Makandar.</h1><p>I am a student who enjoys learning new things, developing useful skills and exploring new opportunities. This website is a small introduction to my background, interests and goals.</p><a class="btn" href="#about">Explore my profile ↓</a></div><div class="avatar" aria-label="Initial R">R</div></div>
+<section id="about"><h2 class="section-title">Bio Data</h2><div class="card"><div class="bio-list">
+<div class="bio-item"><small>Name</small>Rizwan Makandar</div>
+<div class="bio-item"><small>Occupation</small>Student</div>
+<div class="bio-item"><small>Education</small>Currently pursuing my studies</div>
+<div class="bio-item"><small>Location</small>India</div>
+<div class="bio-item"><small>Languages</small>Hindi, English</div>
+<div class="bio-item"><small>Career goal</small>To keep learning and build a successful career</div>
+</div><p class="muted" style="margin-top:15px">I believe in hard work, continuous improvement and treating everyone with respect.</p></div></section>
+<section id="social"><h2 class="section-title">Social Activities</h2><div class="grid">
+<div class="card"><h3>Community & teamwork</h3><p>I enjoy taking part in group activities, helping others and working together to achieve common goals.</p></div>
+<div class="card"><h3>Positive relationships</h3><p>I value friendship, communication, respect and supporting people around me.</p></div>
+</div><p class="muted" style="margin-top:12px">Add your actual volunteering, college events, clubs or community activities here before publishing.</p></section>
+<section id="interests"><h2 class="section-title">My Interests</h2><div class="card"><span class="pill">Technology</span><span class="pill">Learning new skills</span><span class="pill">Science</span><span class="pill">Personal development</span><span class="pill">Creative ideas</span></div></section>
+<section id="achievements"><h2 class="section-title">Achievements</h2><div class="card"><h3>Learning is an achievement</h3><p>I am focused on improving my knowledge, completing academic tasks and building practical skills step by step.</p><p class="muted" style="margin-top:12px">Replace this section with your real awards, certificates, competition results, academic milestones or projects. Do not list achievements you have not earned.</p></div></section>
+<section id="hobbies"><h2 class="section-title">Hobbies</h2><div class="grid">
+<div class="card"><h3>Exploring</h3><p>Discovering new topics and learning from different experiences.</p></div>
+<div class="card"><h3>Spending time with friends</h3><p>Connecting with friends and making memorable moments.</p></div>
+<div class="card"><h3>Technology</h3><p>Exploring digital tools and understanding how things work.</p></div>
+<div class="card"><h3>Self-improvement</h3><p>Building good habits and working towards personal goals.</p></div>
+</div><p class="muted" style="margin-top:12px">Edit these examples to match your real hobbies.</p></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Rizwan Makandar · Personal Portfolio</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
